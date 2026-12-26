@@ -20,7 +20,7 @@ The application was built using Visual Basic .NET Windows Forms, with MySQL as i
 | Project Category | Desktop Application |
 | Application | Point of Sale (POS) |
 | Developed | 2023 |
-| Academic Level | Second Year College |
+| Academic Level | sophomore (2nd year |
 | Platform | Windows |
 
 ## Purpose
