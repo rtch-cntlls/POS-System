@@ -18,7 +18,7 @@ The application was built using Visual Basic .NET Windows Forms, with MySQL as i
 |---|---|
 | Project Category | Desktop Application |
 | Application | Point of Sale (POS) |
-| Developed | 2023 |
+| Developed | 2024 |
 | Platform | Windows |
 
 
