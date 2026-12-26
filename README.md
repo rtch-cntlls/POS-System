@@ -16,14 +16,9 @@ The application was built using Visual Basic .NET Windows Forms, with MySQL as i
 
 | Detail | Description |
 |---|---|
-| Project Type | Academic Project |
 | Project Category | Desktop Application |
 | Application | Point of Sale (POS) |
 | Developed | 2023 |
-| Academic Level | sophomore (2nd year) |
 | Platform | Windows |
 
-## Purpose
-
-The project demonstrates the application of programming concepts in desktop application development, database integration, and sales management using Visual Basic .NET and MySQL.
 
