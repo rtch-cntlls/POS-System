@@ -1,24 +1,30 @@
-# Desktop POS System
+# Snack Stream – Desktop POS System
 
-A simple desktop-based Point of Sale (POS) application designed for managing snack and beverage sales. This academic project was developed in 2023.
+A desktop application for managing snack and beverage sales, processing customer purchases, and storing transaction records.
 
-The application was built using Visual Basic .NET Windows Forms, with MySQL as its database for storing and managing application data.
+This academic project was developed in 2023 using Visual Basic .NET Windows Forms and MySQL.
+
+## 📌 Project Information
+
+| **Detail** | **Description** |
+|---|---|
+| Project Category | Desktop Application |
+| Application | Point of Sale (POS) System |
+| Developed | 2024 |
+| Platform | Windows |
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Visual Basic .NET | Programming Language |
-| Windows Forms | Desktop User Interface |
-| MySQL | Database Management |
+| ![VB.NET](https://img.shields.io/badge/Visual_Basic_.NET-512BD4?style=flat&logo=dotnet&logoColor=white) Visual Basic .NET | Programming language |
+| ![Windows Forms](https://img.shields.io/badge/Windows_Forms-512BD4?style=flat&logo=dotnet&logoColor=white) Windows Forms | Desktop user interface |
+| ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) MySQL | Database management |
 
-## Project Information
+## Features
 
-| Detail | Description |
-|---|---|
-| Project Category | Desktop Application |
-| Application | Point of Sale (POS) |
-| Developed | 2024 |
-| Platform | Windows |
-
-
+- Point-of-sale transactions
+- Snack and beverage sales management
+- Product management
+- Sales transaction recording
+- MySQL database integration
